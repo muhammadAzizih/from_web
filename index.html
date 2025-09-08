@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Formulir</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        margin: 0;
+        height: 130vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background-image: url(img/oj.img.jpg);
+      }
+      form {
+        background-image: url(img/from.jpeg);
+        padding: 20px;
+        border-radius: 8px;
+        width: 320px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+      }
+      label {
+        display: block;
+        margin-top: 10px;
+        font-weight: bold;
+      }
+      input,
+      textarea,
+      select {
+        width: 100%;
+        padding: 6px;
+        margin-top: 5px;
+        border: 1px solid #ccc;
+        border-radius: 5px;
+      }
+      .radio-group,
+      .checkbox-group {
+        margin-top: 5px;
+      }
+      .radio-group input,
+      .checkbox-group input {
+        width: auto;
+        margin-right: 5px;
+      }
+      button {
+        margin-top: 15px;
+        padding: 10px;
+        width: 100%;
+        background: #a3db07;
+        color: white;
+        border: none;
+        border-radius: 6px;
+        cursor: pointer;
+      }
+      button:hover {
+        background: #a3db07;
+      }
+      h2 {
+        text-align: center;
+      }
+    </style>
+  </head>
+  <body>
+    <form action="#" method="post">
+      <h2>Formulir Pendaftaran</h2>
+      <label for="nama">Nama:</label>
+      <input type="text" id="nama" name="nama" required />
+
+      <label for="password">Password:</label>
+      <input type="password" id="password" name="password" required />
+
+      <label for="alamat">Alamat:</label>
+      <textarea id="alamat" name="alamat" rows="3"></textarea>
+
+      <label>Jenis Kelamin:</label>
+      <div class="radio-group">
+        <input type="radio" id="lk" name="jk" value="Laki-laki" />
+        <label for="lk">Laki-laki</label>
+        <input type="radio" id="pr" name="jk" value="Perempuan" />
+        <label for="pr">Perempuan</label>
+      </div>
+
+      <label>Hobi:</label>
+      <div class="checkbox-group">
+        <input type="checkbox" id="membaca" name="hobi" value="Membaca" />
+        <label for="membaca">Membaca</label><br />
+        <input type="checkbox" id="musik" name="hobi" value="Musik" />
+        <label for="musik">Musik</label><br />
+        <input type="checkbox" id="olahraga" name="hobi" value="Olahraga" />
+        <label for="olahraga">Olahraga</label><br />
+        <input type="checkbox" id="traveling" name="hobi" value="Traveling" />
+        <label for="traveling">Traveling</label>
+      </div>
+
+      <label for="jurusan">Jurusan:</label>
+      <select id="jurusan" name="jurusan">
+        <option value="TI">TI</option>
+        <option value="TK">TK</option>
+        <option value="SI">SI</option>
+        <option value="MI">MI</option>
+      </select>
+
+      <button type="submit">Kirim</button>
+    </form>
+  </body>
+</html>
